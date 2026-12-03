@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="112" viewBox="0 0 170 56" role="img" aria-labelledby="title">
+<title id="title">JOURNAL</title>
+<defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#24282d"/><stop offset="1" stop-color="#11191f"/></linearGradient><linearGradient id="gold"><stop stop-color="#866341"/><stop offset=".5" stop-color="#dfbd78"/><stop offset="1" stop-color="#866341"/></linearGradient></defs>
+<rect x="1" y="1" width="168" height="54" rx="4" fill="url(#bg)" stroke="url(#gold)"/>
+<path d="M6 12V6h6 M158 6h6v6 M164 44v6h-6 M12 50H6v-6" fill="none" stroke="#b9975c" stroke-width=".8"/>
+<path d="M24 17q8-4 15 1 7-5 15-1v24q-7-4-15 0-7-4-15 0z M39 18v23 M28 24l7 1 M28 30l7 1 M44 25l6-1 M44 31l6-1" fill="none" stroke="#d8b878" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="104" y="32" text-anchor="middle" fill="#f1dfb8" font-family="Georgia,serif" font-size="11" letter-spacing=".7">JOURNAL</text>
+</svg>
