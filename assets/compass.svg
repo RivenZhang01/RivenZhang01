@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="66" viewBox="0 0 900 66" role="img" aria-labelledby="title">
+<title id="title">Hunter's compass divider</title>
+<defs><linearGradient id="line"><stop stop-color="#857047" stop-opacity="0"/><stop offset=".5" stop-color="#968052"/><stop offset="1" stop-color="#857047" stop-opacity="0"/></linearGradient></defs>
+<path d="M24 33h389 M487 33h389" stroke="url(#line)"/>
+<circle cx="450" cy="33" r="17" fill="none" stroke="#a58b54" stroke-width="1"/>
+<path d="M450 9l5 19 19 5-19 5-5 19-5-19-19-5 19-5z" fill="#52623b"/>
+<path d="M450 9v24h24l-19-5z M450 57V33h-24l19 5z" fill="#cfb57e"/>
+<circle cx="450" cy="33" r="3" fill="#4f3d25"/>
+</svg>

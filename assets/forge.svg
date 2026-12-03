@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="112" viewBox="0 0 170 56" role="img" aria-labelledby="title">
+<title id="title">FORGE</title>
+<defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#f4e6c7"/><stop offset="1" stop-color="#ddc79a"/></linearGradient></defs>
+<rect x="1" y="1" width="168" height="54" rx="3" fill="#60452e" stroke="#a8844f"/>
+<rect x="5" y="5" width="160" height="46" rx="2" fill="url(#bg)"/>
+<rect x="3" y="3" width="164" height="50" rx="3" fill="none" stroke="#e2c590" stroke-width=".6" stroke-dasharray="2 2"/>
+<path d="M23 29h30l-6 7H31z M33 36v5h15 M27 41h26 M40 22l5-9 7 5-7 9z M43 25l-8 10" fill="none" stroke="#435336" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="104" y="32" text-anchor="middle" fill="#3c2a1a" font-family="Georgia,serif" font-size="10.5" font-weight="bold" letter-spacing=".45">FORGE</text>
+</svg>
