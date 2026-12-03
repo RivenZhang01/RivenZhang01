@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/RivenZhang01/RivenZhang01/main/assets/bg3-journal.jpg" width="100%" alt="The Next Quest — Multimodal · Agents · Systems。古金边框中的冒险日志、法术书、D20 与营火。" />
+  <img src="assets/bg3-journal.jpg" width="100%" alt="The Next Quest — Multimodal · Agents · Systems。古金边框中的冒险日志、法术书、D20 与营火。" />
 </p>
 
 <p align="center">
@@ -8,10 +8,10 @@
 </p>
 
 <p align="center">
-  <a href="#quest-log"><img src="https://raw.githubusercontent.com/RivenZhang01/RivenZhang01/main/assets/quest-log.svg" width="170" alt="Quest Log · 研究方向" /></a>
-  <a href="#workbench"><img src="https://raw.githubusercontent.com/RivenZhang01/RivenZhang01/main/assets/workbench.svg" width="170" alt="Workbench · 工程重点" /></a>
-  <a href="#journal"><img src="https://raw.githubusercontent.com/RivenZhang01/RivenZhang01/main/assets/journal.svg" width="170" alt="Journal · 笔记" /></a>
-  <a href="#open-source"><img src="https://raw.githubusercontent.com/RivenZhang01/RivenZhang01/main/assets/open-source.svg" width="170" alt="Open Source · 开源" /></a>
+  <a href="#quest-log"><img src="assets/quest-log.svg" width="170" alt="Quest Log · 研究方向" /></a>
+  <a href="#workbench"><img src="assets/workbench.svg" width="170" alt="Workbench · 工程重点" /></a>
+  <a href="#journal"><img src="assets/journal.svg" width="170" alt="Journal · 笔记" /></a>
+  <a href="#open-source"><img src="assets/open-source.svg" width="170" alt="Open Source · 开源" /></a>
 </p>
 
 ## Quest Log
@@ -47,5 +47,5 @@ Note 整理概念与方法；Blog 记录实践过程；Paper 梳理论文的 Ide
 [查看公开仓库](https://github.com/RivenZhang01?tab=repositories) · [查看 Pull Requests](https://github.com/pulls?q=is%3Apr+author%3ARivenZhang01)
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/RivenZhang01/RivenZhang01/main/assets/campfire.svg" width="100%" alt="冒险日志的金色分隔线与营火。" />
+  <img src="assets/campfire.svg" width="100%" alt="冒险日志的金色分隔线与营火。" />
 </p>
