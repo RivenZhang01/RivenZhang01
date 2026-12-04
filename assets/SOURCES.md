@@ -8,4 +8,4 @@
 - [Baby Naiwa studying](https://www.xiaohongshu.com/explore/6b10afee000000002a0102af): reading and laptop characters.
 - [Naiwa meme collection](https://www.xiaohongshu.com/explore/6a9d62d1000000000b00dfae): the delighted hands-near-mouth expression.
 
-The text-free banner was edited with built-in imagegen from the previous banner and the owner's supplied reference. The final scene is a generated composite rather than a pixel-identical paste of the original memes. Sources are recorded without claiming ownership of the character.
+The central pair is extracted directly from the owner-supplied image, uniformly scaled and horizontally mirrored. Its face, pose and body are retained from the source image. Built-in imagegen was used only to reconstruct the background behind the former central figures in the final composition. The email badge is a local SVG linking to mailto:BORAN002@e.ntu.edu.sg. Sources are recorded without claiming ownership of the character.

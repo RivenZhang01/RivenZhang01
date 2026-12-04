@@ -8,6 +8,6 @@
 
 <p>Happy to connect with others who share these interests.</p>
 
-<p><a href="mailto:BORAN002@e.ntu.edu.sg">BORAN002@e.ntu.edu.sg</a></p>
+<p><a href="mailto:BORAN002@e.ntu.edu.sg" title="BORAN002@e.ntu.edu.sg"><img src="assets/email.svg" alt="Email" width="92" height="28" /></a></p>
 
 </div>
