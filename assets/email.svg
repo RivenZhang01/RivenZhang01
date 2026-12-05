@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="92" height="28" viewBox="0 0 92 28" role="img" aria-labelledby="title">
   <title id="title">Email RivenZhang</title>
-  <rect width="92" height="28" fill="#3a4149"/>
-  <g fill="none" stroke="#fff" stroke-width="1.6" stroke-linejoin="round">
+  <rect width="92" height="28" fill="#292c1e"/>
+  <g fill="none" stroke="#ecd79d" stroke-width="1.6" stroke-linejoin="round">
     <rect x="10" y="7" width="18" height="14" rx="1"/>
     <path d="m10 8 9 7 9-7"/>
   </g>
-  <text x="38" y="18.5" fill="#fff" font-family="Verdana,DejaVu Sans,sans-serif" font-size="13">Email</text>
+  <text x="38" y="18.5" fill="#ecd79d" font-family="Verdana,DejaVu Sans,sans-serif" font-size="13">Email</text>
 </svg>
