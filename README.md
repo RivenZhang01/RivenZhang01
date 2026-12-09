@@ -4,7 +4,7 @@
 
 <h1>RivenZhang</h1>
 
-<p><em>Focused on Multimodal Agents · Multimodal LLM Post-Training</em></p>
+<p><em>Focused on Multimodal Agents</em></p>
 
 <p>Happy to connect with others who share these interests.</p>
 
